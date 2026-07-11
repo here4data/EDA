@@ -1,3 +1,4 @@
+#Ejercicio ficticio, sin datos reales
 ### **Documento Confidencial: Para Distribución Limitada**
 
 **Proyecto NextGen Data: Un Mandato Estratégico para PrimeView**
